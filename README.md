@@ -11,3 +11,9 @@
 - 圣诞快乐 🎄
 
 源码来自 [Asxiangeshennan/3D-Glowing-Particle-Christmas-Tree](https://github.com/Asxiangeshennan/3D-Glowing-Particle-Christmas-Tree)（MIT License）。
+
+## 本仓库的改动（基于原版）
+
+- 去掉了树下的冰湖镜像倒影
+- 入场动画加长到 7 秒：粒子从更远的银河带更大螺旋飞入，相机从高处俯冲推进，标题停留更久
+- 增加粉色元素：粉色极光带、粉/玫瑰色彩球与花环、粉色星轨与魔法阵、粉色萤火与星尘、粉紫烟花、粉色标题渐变与按钮高光
